@@ -1,9 +1,11 @@
-# Smart Bank Management System
+Smart Bank Management System
 
-## Overview
-Smart Bank Management System is a web-based banking application developed using Java, Spring Boot, Hibernate, MySQL, and Thymeleaf.
+Overview
 
-## Features
+Smart Bank Management System is a web-based banking application developed using Java, Spring Boot, Hibernate, MySQL, HTML, CSS, and JavaScript.
+
+Features
+
 - Customer Registration
 - Account Creation
 - Deposit Money
@@ -12,27 +14,31 @@ Smart Bank Management System is a web-based banking application developed using 
 - Transaction Management
 - Secure Banking Operations
 
-## Technologies Used
+Technologies Used
+
 - Java
 - Spring Boot
 - Hibernate
 - MySQL
-- Thymeleaf
 - HTML
 - CSS
+- JavaScript
 - Bootstrap
 
-## Project Structure
+Project Structure
+
 - Backend: Spring Boot
 - Database: MySQL
 - ORM: Hibernate
-- Frontend: Thymeleaf Templates
+- Frontend: HTML, CSS, JavaScript
 
-## Future Enhancements
+Future Enhancements
+
 - Online Fund Transfer
 - ATM Simulation
 - Email Notifications
 - Mobile Banking Features
 
-## Author
-Rakshitha K
+Author
+
+K Rakshitha
