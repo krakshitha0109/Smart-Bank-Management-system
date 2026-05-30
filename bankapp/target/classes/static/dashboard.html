@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Smart Bank Dashboard</title>
+
+    <link rel="stylesheet" href="style.css?v=11">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+	<div class="sidebar">
+
+	    <h2 class="neon-heading">🏦 Smart Bank</h2>
+
+	    <button onclick="window.location.href='dashboard.html'">
+	        🏠 Home
+	    </button>
+
+	    <button onclick="window.location.href='deposit.html'">
+	        💰 Deposit
+	    </button>
+
+	    <button onclick="window.location.href='withdraw.html'">
+	        💸 Withdraw
+	    </button>
+
+	    <button onclick="window.location.href='transfer.html'">
+	        🔁 Transfer
+	    </button>
+
+	    <button onclick="window.location.href='transactions.html'">
+	        📜 Transactions
+	    </button>
+		<button onclick="window.location.href='profile.html'">
+		           👤 Profile
+		       </button>
+		
+	    <button class="logout-btn"
+	            onclick="logout()">
+	        🚪 Logout
+	    </button>
+
+	</div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+		<button onclick="toggleTheme()" id="themeBtn">
+
+		🌙 Dark Mode
+
+		</button>
+
+        <h1 id="welcome">
+            Welcome Back 👋
+        </h1>
+
+        <div class="cards">
+
+            <div class="card blue">
+
+                <h3>Total Balance</h3>
+
+                <p id="balance">
+                    ₹ 0
+                </p>
+
+            </div>
+			<div class="card purple">
+
+			    <h3>Account Status</h3>
+
+			    <p id="status">
+			        ACTIVE
+			    </p>
+
+			    <button class="status-btn" onclick="window.location.href='manage-account.html'">
+			        Manage
+			    </button>
+
+			</div>
+			
+			<div class="chart-card">
+
+			    <h2>📊 Banking Analytics</h2>
+
+			    <canvas id="bankChart"></canvas>
+
+			</div>
+			
+
+           
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+<script src="dashboard.js?v=11"></script>
+
+</body>
+
+</html>

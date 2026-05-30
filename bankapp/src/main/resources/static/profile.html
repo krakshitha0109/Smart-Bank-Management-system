@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+    <title>Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+
+        <h2>🏦 Smart Bank</h2>
+
+        <button onclick="window.location.href='dashboard.html'">
+            🏠 Home
+        </button>
+
+        <button onclick="window.location.href='profile.html'">
+            👤 Profile
+        </button>
+
+    </div>
+
+    <div class="main-content">
+
+		<div class="profile-card">
+
+		    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+		         class="profile-img">
+
+		    <h1 id="name">Rakshitha</h1>
+
+		    <div class="profile-details">
+
+		        <p>
+		            <strong>Account Number:</strong>
+		            <span id="accNo"></span>
+		        </p>
+
+		        <p>
+		            <strong>Customer Name:</strong>
+		            <span id="custName"></span>
+		        </p>
+				
+				<p>
+					            <strong>Email:</strong>
+					            <span id="email"></span>
+					        </p>
+
+		        <p>
+		            <strong>Balance:</strong>
+		            ₹ <span id="balance"></span>
+		        </p>
+
+		        <p>
+		            <strong>Status:</strong>
+		            <span id="status"></span>
+		        </p>
+
+		       
+
+		        <p>
+		            <strong>Account Type:</strong>
+		            <span>SAVINGS</span>
+		        </p>
+
+		    </div>
+			<button id="showPinBtn"
+			        onclick="showPinBox()">
+			    🔐 Change PIN
+			</button>
+
+			<div id="pinSection"
+			     style="display:none;">
+
+			    <input type="password"
+			           id="oldPin"
+			           placeholder="Enter Old PIN">
+
+			    <input type="password"
+			           id="newPin"
+			           placeholder="Enter New PIN">
+
+			    <button onclick="changePin()">
+			        ✅ Confirm
+			    </button>
+
+			    <p id="pinMsg"></p>
+
+			</div>
+
+		
+		</div>
+
+    </div>
+
+</div>
+
+<script src="profile.js?v=10"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+
+    <title>Smart Bank Login</title>
+
+    <link rel="stylesheet" href="style.css?v=4">
+
+</head>
+
+<body>
+
+	<div class="box">
+
+	    <h1>🏦 Smart Bank Login</h1>
+
+	    <input type="number"
+	           id="loginAcc"
+	           placeholder="Enter Account Number">
+
+			   <div class="password-box">
+
+			       <input type="password"
+			              id="loginPin"
+			              placeholder="Enter PIN">
+
+			       <span class="eye"
+			             onclick="togglePassword()">
+			           👁️
+			       </span>
+
+			   </div>
+			   <p class="forgot-text">
+
+			       <a href="forgot-pin.html">
+			           Forgot PIN?
+			       </a>
+
+			   </p>
+
+	    <button class="login-btn" onclick="loginAccount()">
+	        Login
+	    </button>
+		<p class="register-text">
+
+		    New User?
+
+		    <a href="create-account.html">
+		        Create Account
+		    </a>
+
+		</p>
+
+	    <p id="message"></p>
+
+	</div>
+	<script src="script.js?v=10"></script>
+
+</body>
+
+</html>

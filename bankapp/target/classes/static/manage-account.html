@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Manage Account</title>
+
+    <link rel="stylesheet" href="style.css?v=10">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>🏦 Smart Bank</h2>
+
+        <button onclick="window.location.href='dashboard.html'">
+            🏠 Home
+        </button>
+
+        <button onclick="window.location.href='deposit.html'">
+            💰 Deposit
+        </button>
+
+        <button onclick="window.location.href='withdraw.html'">
+            💸 Withdraw
+        </button>
+
+        <button onclick="window.location.href='transfer.html'">
+            🔁 Transfer
+        </button>
+
+        <button onclick="window.location.href='transactions.html'">
+            📜 Transactions
+        </button>
+
+        
+
+        <button onclick="window.location.href='manage-account.html'">
+            ⚙ Manage Account
+        </button>
+
+        <button class="logout-btn"
+                onclick="logout()">
+            🚪 Logout
+        </button>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <h1>⚙ Manage Account</h1>
+
+        <div class="card purple manage-card">
+
+            <input type="number"
+                   id="accNo"
+                   placeholder="Enter Account Number">
+
+            <button onclick="blockAccount()">
+                🚫 Block Account
+            </button>
+
+            <button onclick="activateAccount()">
+                ✅ Activate Account
+            </button>
+
+            <button onclick="closeAccount()">
+                ❌ Close Account
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="manage-account.js?v=10"></script>
+
+</body>
+
+</html>

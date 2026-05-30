@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Transactions</title>
+
+    <link rel="stylesheet" href="style.css?v=10">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+
+        <h2>🏦 Smart Bank</h2>
+
+        <button onclick="window.location.href='dashboard.html'">
+            🏠 Home
+        </button>
+
+        <button onclick="window.location.href='deposit.html'">
+            💰 Deposit
+        </button>
+
+        <button onclick="window.location.href='withdraw.html'">
+            💸 Withdraw
+        </button>
+		<button onclick="window.location.href='profile.html'">
+		           👤 Profile
+		       </button>
+		<button onclick="window.location.href='transfer.html'">
+					        🔁 Transfer
+					    </button>
+
+        <button onclick="window.location.href='transactions.html'">
+            📜 Transactions
+        </button>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1 class="neon-heading">📜 Transaction History</h1>
+		<button class="pdf-btn"
+		        onclick="downloadPDF()">
+		    📄 Download Statement
+		</button>
+		
+		
+		<div class="filter-box">
+
+		    <select id="typeFilter" onchange="loadTransactions()">
+
+		        <option value="ALL">All Transactions</option>
+
+		        <option value="DEPOSIT">DEPOSIT</option>
+
+		        <option value="WITHDRAW">WITHDRAW</option>
+
+		        <option value="TRANSFERED">TRANSFERED</option>
+
+		        <option value="RECEIVED">RECEIVED</option>
+
+		    </select>
+
+		</div>
+
+        <table class="txn-table">
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+					<th>Name</th>
+                    <th>Type</th>
+                    <th>Amount</th>
+                    <th>Date</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="txnBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="transactions.js?v=10"></script>
+
+</body>
+
+</html>

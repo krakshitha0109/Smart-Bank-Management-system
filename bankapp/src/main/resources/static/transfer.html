@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Transfer Money</title>
+
+    <link rel="stylesheet" href="style.css?v=16">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>🏦 Smart Bank</h2>
+
+        <button onclick="window.location.href='dashboard.html'">
+            🏠 Home
+        </button>
+
+        <button onclick="window.location.href='deposit.html'">
+            💰 Deposit
+        </button>
+
+        <button onclick="window.location.href='withdraw.html'">
+            💸 Withdraw
+        </button>
+
+        <button onclick="window.location.href='transfer.html'">
+            🔁 Transfer
+        </button>
+
+        <button onclick="window.location.href='transactions.html'">
+            📜 Transactions
+        </button>
+		
+
+        <button class="logout-btn"
+                onclick="logout()">
+            🚪 Logout
+        </button>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <h1 class="neon-heading">🔁 Transfer Money</h1>
+
+        <div class="card blue transfer-card glass-card">
+
+            <input type="number"
+                   id="receiverAcc"
+                   placeholder="Receiver Account Number">
+
+            <input type="number"
+                   id="amount"
+                   placeholder="Enter Amount">
+
+            <button class="transfer-btn" onclick="transferMoney()">
+                Transfer
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+		<div class="tips-box">
+
+		    <h3>💡 Smart Transfer Tips</h3>
+
+		    <p id="tip-slider"></p>
+
+		</div>
+
+    </div>
+
+</div>
+
+<script src="transfer.js?v=11"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="style.css?v=10">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>🏦 Smart Bank</h2>
+
+        
+
+        <button onclick="window.location.href='create-account.html'">
+            👤 Create Account
+        </button>
+
+        <button class="logout-btn"
+                onclick="logout()">
+            🚪 Logout
+        </button>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <h1>👤 Create New Account</h1>
+
+        <div class="card blue create-card">
+
+            <input type="number"
+                   id="accNo"
+                   placeholder="Account Number">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Customer Name">
+
+            <input type="password"
+                   id="pin"
+                   placeholder="Enter PIN">
+
+            <input type="number"
+                   id="balance"
+                   placeholder="Initial Balance">
+
+            <button onclick="createAccount()">
+                Create Account
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="create-account.js?v=10"></script>
+
+</body>
+
+</html>
